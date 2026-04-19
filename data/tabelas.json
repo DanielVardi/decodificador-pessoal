@@ -1,0 +1,102 @@
+{
+  "elementos": {
+    "FOGO":  {"cor": "vermelho", "chakra": 3, "numero": 9, "signo": ["ÁRIES", "LEÃO", "SAGITÁRIO"]},
+    "TERRA": {"cor": "verde",    "chakra": 1, "numero": 4, "signo": ["TOURO", "VIRGEM", "CAPRICÓRNIO"]},
+    "AR":    {"cor": "amarelo",  "chakra": 5, "numero": 7, "signo": ["GÊMEOS", "LIBRA", "AQUÁRIO"]},
+    "ÁGUA":  {"cor": "azul",     "chakra": 2, "numero": 3, "signo": ["CÂNCER", "ESCORPIÃO", "PEIXES"]}
+  },
+
+  "significados_numeros": {
+    "1": {"curto": "Início, individualidade, ação",          "longo": "O número 1 representa o começo de tudo, a força da vontade individual e a coragem de iniciar."},
+    "2": {"curto": "Parceria, equilíbrio, receptividade",    "longo": "O 2 simboliza a dualidade, a busca pelo equilíbrio e a força nas parcerias."},
+    "3": {"curto": "Expressão, criatividade, comunicação",   "longo": "O 3 é a energia da expansão criativa, da comunicação e da alegria de viver."},
+    "4": {"curto": "Estabilidade, estrutura, trabalho",      "longo": "O 4 representa as fundações sólidas, a disciplina e a construção paciente."},
+    "5": {"curto": "Mudança, liberdade, aventura",           "longo": "O 5 é o número da transformação, da busca pela liberdade e das novas experiências."},
+    "6": {"curto": "Harmonia, responsabilidade, cura",       "longo": "O 6 traz a energia do amor, da responsabilidade familiar e da cura."},
+    "7": {"curto": "Espiritualidade, análise, introspecção", "longo": "O 7 é o número do mistério, da busca espiritual e do conhecimento profundo."},
+    "8": {"curto": "Abundância, poder, manifestação",        "longo": "O 8 representa o fluxo infinito da abundância e o equilíbrio entre o espiritual e o material."},
+    "9": {"curto": "Completude, humanitarismo, sabedoria",   "longo": "O 9 é o número da completude, da sabedoria universal e do fim de ciclos."},
+    "11": {"curto": "Mestre Iluminador, intuição elevada",   "longo": "O 11 é número mestre de iluminação espiritual e intuição amplificada."},
+    "22": {"curto": "Mestre Construtor, potencial máximo",   "longo": "O 22 é o número mestre da manifestação em grande escala."},
+    "33": {"curto": "Mestre Curador, amor universal",        "longo": "O 33 representa o amor universal e o serviço à humanidade."}
+  },
+
+  "numerologia_pitagorica": {
+    "tabela_letras": {
+      "A": 1, "J": 1, "S": 1,
+      "B": 2, "K": 2, "T": 2,
+      "C": 3, "L": 3, "U": 3,
+      "D": 4, "M": 4, "V": 4,
+      "E": 5, "N": 5, "W": 5,
+      "F": 6, "O": 6, "X": 6,
+      "G": 7, "P": 7, "Y": 7,
+      "H": 8, "Q": 8, "Z": 8,
+      "I": 9, "R": 9
+    }
+  },
+
+  "gematria_simples": {
+    "A": 1,  "B": 2,  "C": 3,  "D": 4,  "E": 5,
+    "F": 6,  "G": 7,  "H": 8,  "I": 9,  "J": 10,
+    "K": 20, "L": 30, "M": 40, "N": 50, "O": 70,
+    "P": 80, "Q": 100,"R": 200,"S": 300,"T": 400,
+    "U": 6,  "V": 6,  "W": 6,  "X": 60, "Y": 10, "Z": 7
+  },
+
+  "arcanos_maiores_numerologia": {
+    "0":  "O Louco — inocência, início, salto de fé",
+    "1":  "O Mago — vontade, manifestação, habilidade",
+    "2":  "A Sacerdotisa — intuição, mistério, paciência",
+    "3":  "A Imperatriz — fertilidade, abundância, criação",
+    "4":  "O Imperador — autoridade, estrutura, ordem",
+    "5":  "O Hierofante — tradição, ensinamento, ritual",
+    "6":  "Os Enamorados — amor, escolha, valores",
+    "7":  "O Carro — vitória, controle, conquista",
+    "8":  "A Força — coragem, autodomínio, compaixão",
+    "9":  "O Eremita — sabedoria, introspecção, busca",
+    "10": "Roda da Fortuna — ciclos, karma, mudança",
+    "11": "A Justiça — equilíbrio, verdade, lei",
+    "12": "O Enforcado — sacrifício, nova perspectiva",
+    "13": "A Morte — transformação, fim de ciclo",
+    "14": "A Temperança — equilíbrio, moderação, integração",
+    "15": "O Diabo — apego, sombra, padrões limitantes",
+    "16": "A Torre — ruptura, revelação, crise libertadora",
+    "17": "A Estrela — esperança, renovação, cura",
+    "18": "A Lua — ilusão, inconsciente, intuição profunda",
+    "19": "O Sol — alegria, sucesso, clareza",
+    "20": "O Julgamento — renascimento, chamado, decisão",
+    "21": "O Mundo — completude, realização, ciclo completo"
+  },
+
+  "lenormand_combinacoes_classicas": {
+    "24+25": "Compromisso de amor / casamento",
+    "15+34": "Prosperidade financeira abundante",
+    "5+36":  "Karma de saúde / ancestralidade",
+    "16+31": "Grande sucesso e clareza de propósito",
+    "6+21":  "Obstáculo causado por confusão ou dúvida",
+    "7+11":  "Conflito com transformação necessária",
+    "13+17": "Novo começo com mudança positiva",
+    "26+33": "Segredo revelado / solução oculta encontrada"
+  },
+
+  "chakras_numeros": {
+    "1": {"chakra": "Raiz",        "frequencia": 396},
+    "2": {"chakra": "Sacral",      "frequencia": 417},
+    "3": {"chakra": "Plexo Solar", "frequencia": 528},
+    "4": {"chakra": "Coração",     "frequencia": 639},
+    "5": {"chakra": "Garganta",    "frequencia": 741},
+    "6": {"chakra": "Coração",     "frequencia": 639},
+    "7": {"chakra": "Terceiro Olho","frequencia": 852},
+    "8": {"chakra": "Plexo Solar", "frequencia": 528},
+    "9": {"chakra": "Coroa",       "frequencia": 963}
+  },
+
+  "grabovoi_temas_principais": {
+    "saude":        "8 188 888 8",
+    "prosperidade": "520 741 8",
+    "amor":         "888 412 1289018",
+    "protecao":     "9 187 948 181",
+    "clareza":      "891 012 481",
+    "proposito":    "914 481 319"
+  }
+}
