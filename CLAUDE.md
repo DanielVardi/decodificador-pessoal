@@ -5,7 +5,12 @@ Site de autoconhecimento que cruza múltiplos sistemas simbólicos (numerologia,
 
 Desenvolvido por: **Daniel Dominique Vardi / Publigibi 2026**
 Stack: **Python + Streamlit**
-Status: **v1.0 — funcionando localmente, pronto para deploy**
+Status: **v1.0 — deployado e funcionando**
+
+## Links
+- **Repositório GitHub:** https://github.com/DanielVardi/decodificador-pessoal
+- **App online:** https://decodificador-pessoal.streamlit.app (ou verificar URL atual no share.streamlit.io)
+- **Deploy:** Streamlit Cloud — branch `main`, entry point `app.py`
 
 ---
 
@@ -140,11 +145,13 @@ Resultado mantido entre 3 e 7 dígitos.
 
 ---
 
-## Deploy (Streamlit Cloud)
+## Deploy (Streamlit Cloud) — CONCLUÍDO
 
-1. Repositório GitHub privado com todo o conteúdo de `decoder_prototipo/`
-2. Em share.streamlit.io: New app → selecionar repo → `app.py` como entry point
-3. Convidar usuários pelo e-mail no painel do Streamlit Cloud
+- Repositório: https://github.com/DanielVardi/decodificador-pessoal (público)
+- Deploy feito em 18/04/2026 via share.streamlit.io
+- Entry point: `app.py`, branch `main`
+- Para convidar testadores: painel do app → **Settings → Sharing** → adicionar e-mails
+- Para atualizar o app após mudanças no código: `git add . && git commit -m "descrição" && git push` — o Streamlit redeploya automaticamente
 
 ---
 
